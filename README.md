@@ -1,7 +1,7 @@
 
 # 💫 About Me:
 
-# Hi there, I'm Srushti Navnath Jamdar! 👋
+# Hi there, I'm Srushti Navnath Jamdar 👋
 
 ### 🚀 Artificial Intelligence & Data Science Student | Aspiring AI/ML Engineer
 
